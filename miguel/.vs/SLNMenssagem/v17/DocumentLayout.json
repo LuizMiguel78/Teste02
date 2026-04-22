@@ -1,0 +1,231 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\tarde.cetafest\\Documents\\Repos\\C# TDD\\SLNMenssagem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{790D4421-5172-41C8-A582-748D5CF891C3}|MenssagemProjeto\\MenssagemProjeto.csproj|c:\\users\\tarde.cetafest\\documents\\repos\\c# tdd\\slnmenssagem\\menssagemprojeto\\views\\home\\oi.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{790D4421-5172-41C8-A582-748D5CF891C3}|MenssagemProjeto\\MenssagemProjeto.csproj|solutionrelative:menssagemprojeto\\views\\home\\oi.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{790D4421-5172-41C8-A582-748D5CF891C3}|MenssagemProjeto\\MenssagemProjeto.csproj|c:\\users\\tarde.cetafest\\documents\\repos\\c# tdd\\slnmenssagem\\menssagemprojeto\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{790D4421-5172-41C8-A582-748D5CF891C3}|MenssagemProjeto\\MenssagemProjeto.csproj|solutionrelative:menssagemprojeto\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{790D4421-5172-41C8-A582-748D5CF891C3}|MenssagemProjeto\\MenssagemProjeto.csproj|c:\\users\\tarde.cetafest\\documents\\repos\\c# tdd\\slnmenssagem\\menssagemprojeto\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{790D4421-5172-41C8-A582-748D5CF891C3}|MenssagemProjeto\\MenssagemProjeto.csproj|solutionrelative:menssagemprojeto\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{790D4421-5172-41C8-A582-748D5CF891C3}|MenssagemProjeto\\MenssagemProjeto.csproj|c:\\users\\tarde.cetafest\\documents\\repos\\c# tdd\\slnmenssagem\\menssagemprojeto\\views\\home\\zoka.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{790D4421-5172-41C8-A582-748D5CF891C3}|MenssagemProjeto\\MenssagemProjeto.csproj|solutionrelative:menssagemprojeto\\views\\home\\zoka.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{790D4421-5172-41C8-A582-748D5CF891C3}|MenssagemProjeto\\MenssagemProjeto.csproj|c:\\users\\tarde.cetafest\\documents\\repos\\c# tdd\\slnmenssagem\\menssagemprojeto\\views\\home\\alan.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{790D4421-5172-41C8-A582-748D5CF891C3}|MenssagemProjeto\\MenssagemProjeto.csproj|solutionrelative:menssagemprojeto\\views\\home\\alan.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{790D4421-5172-41C8-A582-748D5CF891C3}|MenssagemProjeto\\MenssagemProjeto.csproj|c:\\users\\tarde.cetafest\\documents\\repos\\c# tdd\\slnmenssagem\\menssagemprojeto\\views\\home\\vibes.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{790D4421-5172-41C8-A582-748D5CF891C3}|MenssagemProjeto\\MenssagemProjeto.csproj|solutionrelative:menssagemprojeto\\views\\home\\vibes.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{790D4421-5172-41C8-A582-748D5CF891C3}|MenssagemProjeto\\MenssagemProjeto.csproj|c:\\users\\tarde.cetafest\\documents\\repos\\c# tdd\\slnmenssagem\\menssagemprojeto\\views\\home\\mob.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{790D4421-5172-41C8-A582-748D5CF891C3}|MenssagemProjeto\\MenssagemProjeto.csproj|solutionrelative:menssagemprojeto\\views\\home\\mob.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{790D4421-5172-41C8-A582-748D5CF891C3}|MenssagemProjeto\\MenssagemProjeto.csproj|c:\\users\\tarde.cetafest\\documents\\repos\\c# tdd\\slnmenssagem\\menssagemprojeto\\views\\home\\cadastrar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{790D4421-5172-41C8-A582-748D5CF891C3}|MenssagemProjeto\\MenssagemProjeto.csproj|solutionrelative:menssagemprojeto\\views\\home\\cadastrar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{790D4421-5172-41C8-A582-748D5CF891C3}|MenssagemProjeto\\MenssagemProjeto.csproj|c:\\users\\tarde.cetafest\\documents\\repos\\c# tdd\\slnmenssagem\\menssagemprojeto\\views\\home\\luiz.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{790D4421-5172-41C8-A582-748D5CF891C3}|MenssagemProjeto\\MenssagemProjeto.csproj|solutionrelative:menssagemprojeto\\views\\home\\luiz.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{790D4421-5172-41C8-A582-748D5CF891C3}|MenssagemProjeto\\MenssagemProjeto.csproj|c:\\users\\tarde.cetafest\\documents\\repos\\c# tdd\\slnmenssagem\\menssagemprojeto\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{790D4421-5172-41C8-A582-748D5CF891C3}|MenssagemProjeto\\MenssagemProjeto.csproj|solutionrelative:menssagemprojeto\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{790D4421-5172-41C8-A582-748D5CF891C3}|MenssagemProjeto\\MenssagemProjeto.csproj|c:\\users\\tarde.cetafest\\documents\\repos\\c# tdd\\slnmenssagem\\menssagemprojeto\\views\\home\\miguel.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{790D4421-5172-41C8-A582-748D5CF891C3}|MenssagemProjeto\\MenssagemProjeto.csproj|solutionrelative:menssagemprojeto\\views\\home\\miguel.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{790D4421-5172-41C8-A582-748D5CF891C3}|MenssagemProjeto\\MenssagemProjeto.csproj|c:\\users\\tarde.cetafest\\documents\\repos\\c# tdd\\slnmenssagem\\menssagemprojeto\\views\\home\\registrar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{790D4421-5172-41C8-A582-748D5CF891C3}|MenssagemProjeto\\MenssagemProjeto.csproj|solutionrelative:menssagemprojeto\\views\\home\\registrar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{790D4421-5172-41C8-A582-748D5CF891C3}|MenssagemProjeto\\MenssagemProjeto.csproj|c:\\users\\tarde.cetafest\\documents\\repos\\c# tdd\\slnmenssagem\\menssagemprojeto\\views\\home\\vendas.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{790D4421-5172-41C8-A582-748D5CF891C3}|MenssagemProjeto\\MenssagemProjeto.csproj|solutionrelative:menssagemprojeto\\views\\home\\vendas.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\tarde.cetafest\\Documents\\Repos\\C# TDD\\SLNMenssagem\\MenssagemProjeto\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "MenssagemProjeto\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\tarde.cetafest\\Documents\\Repos\\C# TDD\\SLNMenssagem\\MenssagemProjeto\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "MenssagemProjeto\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-04-15T18:24:16.512Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\tarde.cetafest\\Documents\\Repos\\C# TDD\\SLNMenssagem\\MenssagemProjeto\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "MenssagemProjeto\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\tarde.cetafest\\Documents\\Repos\\C# TDD\\SLNMenssagem\\MenssagemProjeto\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "MenssagemProjeto\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-15T18:05:35.301Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Alan.cshtml",
+              "DocumentMoniker": "C:\\Users\\tarde.cetafest\\Documents\\Repos\\C# TDD\\SLNMenssagem\\MenssagemProjeto\\Views\\Home\\Alan.cshtml",
+              "RelativeDocumentMoniker": "MenssagemProjeto\\Views\\Home\\Alan.cshtml",
+              "ToolTip": "C:\\Users\\tarde.cetafest\\Documents\\Repos\\C# TDD\\SLNMenssagem\\MenssagemProjeto\\Views\\Home\\Alan.cshtml",
+              "RelativeToolTip": "MenssagemProjeto\\Views\\Home\\Alan.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-15T18:01:11.123Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Zoka.cshtml",
+              "DocumentMoniker": "C:\\Users\\tarde.cetafest\\Documents\\Repos\\C# TDD\\SLNMenssagem\\MenssagemProjeto\\Views\\Home\\Zoka.cshtml",
+              "RelativeDocumentMoniker": "MenssagemProjeto\\Views\\Home\\Zoka.cshtml",
+              "ToolTip": "C:\\Users\\tarde.cetafest\\Documents\\Repos\\C# TDD\\SLNMenssagem\\MenssagemProjeto\\Views\\Home\\Zoka.cshtml",
+              "RelativeToolTip": "MenssagemProjeto\\Views\\Home\\Zoka.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-15T18:01:36.262Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Vibes.cshtml",
+              "DocumentMoniker": "C:\\Users\\tarde.cetafest\\Documents\\Repos\\C# TDD\\SLNMenssagem\\MenssagemProjeto\\Views\\Home\\Vibes.cshtml",
+              "RelativeDocumentMoniker": "MenssagemProjeto\\Views\\Home\\Vibes.cshtml",
+              "ToolTip": "C:\\Users\\tarde.cetafest\\Documents\\Repos\\C# TDD\\SLNMenssagem\\MenssagemProjeto\\Views\\Home\\Vibes.cshtml",
+              "RelativeToolTip": "MenssagemProjeto\\Views\\Home\\Vibes.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAmAQAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-15T18:00:47.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Mob.cshtml",
+              "DocumentMoniker": "C:\\Users\\tarde.cetafest\\Documents\\Repos\\C# TDD\\SLNMenssagem\\MenssagemProjeto\\Views\\Home\\Mob.cshtml",
+              "RelativeDocumentMoniker": "MenssagemProjeto\\Views\\Home\\Mob.cshtml",
+              "ToolTip": "C:\\Users\\tarde.cetafest\\Documents\\Repos\\C# TDD\\SLNMenssagem\\MenssagemProjeto\\Views\\Home\\Mob.cshtml",
+              "RelativeToolTip": "MenssagemProjeto\\Views\\Home\\Mob.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-15T18:00:17Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Miguel.cshtml",
+              "DocumentMoniker": "C:\\Users\\tarde.cetafest\\Documents\\Repos\\C# TDD\\SLNMenssagem\\MenssagemProjeto\\Views\\Home\\Miguel.cshtml",
+              "RelativeDocumentMoniker": "MenssagemProjeto\\Views\\Home\\Miguel.cshtml",
+              "ToolTip": "C:\\Users\\tarde.cetafest\\Documents\\Repos\\C# TDD\\SLNMenssagem\\MenssagemProjeto\\Views\\Home\\Miguel.cshtml",
+              "RelativeToolTip": "MenssagemProjeto\\Views\\Home\\Miguel.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-15T17:59:51.747Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Luiz.cshtml",
+              "DocumentMoniker": "C:\\Users\\tarde.cetafest\\Documents\\Repos\\C# TDD\\SLNMenssagem\\MenssagemProjeto\\Views\\Home\\Luiz.cshtml",
+              "RelativeDocumentMoniker": "MenssagemProjeto\\Views\\Home\\Luiz.cshtml",
+              "ToolTip": "C:\\Users\\tarde.cetafest\\Documents\\Repos\\C# TDD\\SLNMenssagem\\MenssagemProjeto\\Views\\Home\\Luiz.cshtml",
+              "RelativeToolTip": "MenssagemProjeto\\Views\\Home\\Luiz.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-15T17:59:17.162Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Oi.cshtml",
+              "DocumentMoniker": "C:\\Users\\tarde.cetafest\\Documents\\Repos\\C# TDD\\SLNMenssagem\\MenssagemProjeto\\Views\\Home\\Oi.cshtml",
+              "RelativeDocumentMoniker": "MenssagemProjeto\\Views\\Home\\Oi.cshtml",
+              "ToolTip": "C:\\Users\\tarde.cetafest\\Documents\\Repos\\C# TDD\\SLNMenssagem\\MenssagemProjeto\\Views\\Home\\Oi.cshtml",
+              "RelativeToolTip": "MenssagemProjeto\\Views\\Home\\Oi.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-15T17:57:09.212Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Cadastrar.cshtml",
+              "DocumentMoniker": "C:\\Users\\tarde.cetafest\\Documents\\Repos\\C# TDD\\SLNMenssagem\\MenssagemProjeto\\Views\\Home\\Cadastrar.cshtml",
+              "RelativeDocumentMoniker": "MenssagemProjeto\\Views\\Home\\Cadastrar.cshtml",
+              "ToolTip": "C:\\Users\\tarde.cetafest\\Documents\\Repos\\C# TDD\\SLNMenssagem\\MenssagemProjeto\\Views\\Home\\Cadastrar.cshtml",
+              "RelativeToolTip": "MenssagemProjeto\\Views\\Home\\Cadastrar.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-15T17:56:19.008Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Registrar.cshtml",
+              "DocumentMoniker": "C:\\Users\\tarde.cetafest\\Documents\\Repos\\C# TDD\\SLNMenssagem\\MenssagemProjeto\\Views\\Home\\Registrar.cshtml",
+              "RelativeDocumentMoniker": "MenssagemProjeto\\Views\\Home\\Registrar.cshtml",
+              "ToolTip": "C:\\Users\\tarde.cetafest\\Documents\\Repos\\C# TDD\\SLNMenssagem\\MenssagemProjeto\\Views\\Home\\Registrar.cshtml",
+              "RelativeToolTip": "MenssagemProjeto\\Views\\Home\\Registrar.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-15T17:55:14.368Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Vendas.cshtml",
+              "DocumentMoniker": "C:\\Users\\tarde.cetafest\\Documents\\Repos\\C# TDD\\SLNMenssagem\\MenssagemProjeto\\Views\\Home\\Vendas.cshtml",
+              "RelativeDocumentMoniker": "MenssagemProjeto\\Views\\Home\\Vendas.cshtml",
+              "ToolTip": "C:\\Users\\tarde.cetafest\\Documents\\Repos\\C# TDD\\SLNMenssagem\\MenssagemProjeto\\Views\\Home\\Vendas.cshtml",
+              "RelativeToolTip": "MenssagemProjeto\\Views\\Home\\Vendas.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-15T17:53:25.166Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\tarde.cetafest\\Documents\\Repos\\C# TDD\\SLNMenssagem\\MenssagemProjeto\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "MenssagemProjeto\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\tarde.cetafest\\Documents\\Repos\\C# TDD\\SLNMenssagem\\MenssagemProjeto\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "MenssagemProjeto\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAgwDsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T17:52:12.273Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
